@@ -1,7 +1,7 @@
 {
   "name": "@aadhixd777/baileys",
   "type": "module",
-  "version": "7.2.2-rc14",
+  "version": "7.3.2-rc14",
   "description": "A WebSockets library for interacting with WhatsApp Web",
   "keywords": [
     "whatsapp",
@@ -9,8 +9,7 @@
   ],
   "homepage": "https://github.com/Xion-Xer/Baileys/",
   "repository": {
-    "type": "git",
-    "url": "git+https://github.com/Xion-Xer/Baileys.git"
+    "url": "git@github.com:Xion-Xer/Baileys.git"
   },
   "license": "MIT",
   "author": "Aadhi xd",
